@@ -1,5 +1,3 @@
-# diabetes-prediction
-
 # Diabetes Prediction Using Artificial Neural Networks
 
 ## Overview
